@@ -925,6 +925,16 @@ summary::-webkit-details-marker {
   text-align: center;
 }
 
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 0.85rem;
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
 /* Skills */
 
 .skill-panel {
