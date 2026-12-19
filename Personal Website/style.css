@@ -821,6 +821,10 @@ body.room-contact,
 
 .note-card p:last-child { margin: 0; }
 
+.summary-card {
+  margin: 0 0 1.8rem;
+}
+
 .shelf {
   display: grid;
   gap: 1rem;
